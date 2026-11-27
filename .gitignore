@@ -1,0 +1,4 @@
+data/hours/
+*.json.gz
+run.log
+*.tmp

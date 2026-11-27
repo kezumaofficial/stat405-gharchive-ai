@@ -1,0 +1,55 @@
+Days analysed: 71  (dropped for <20 hours: 0 )
+Timing: timing.txt not found 
+Pushes/day: 0.85M in 2019 -> 2.15M in 2024
+Bot share of all events: 4% in 2019 -> 26% in 2024
+AI-mention commits per 10,000: 0.1 in 2019 -> 8.8 in 2024
+
+Gap between actual and pre-AI trend (mean of actual/predicted - 1):
+              outcome        period  gap share_above_band share_below_band
+               Pushes After Copilot -15%               0%              38%
+               Pushes After ChatGPT -31%               0%              84%
+ Pull requests opened After Copilot -19%               0%              44%
+ Pull requests opened After ChatGPT -34%               0%              88%
+     New repositories After Copilot  -3%              12%              31%
+     New repositories After ChatGPT -42%               0%             100%
+
+Segmented model, Newey-West 95% CI (level jumps in %, slopes in % per month):
+              outcome      term   pct            ci    p_nw
+               Pushes   copilot -12.5 [-20.2, -3.9] 0.00510
+               Pushes t_copilot  -0.3   [-1.4, 0.9] 0.63000
+               Pushes   chatgpt  -6.2 [-20.4, 10.6] 0.45000
+               Pushes t_chatgpt  -0.6   [-1.8, 0.6] 0.32000
+ Pull requests opened   copilot -17.1 [-25.5, -7.9] 0.00049
+ Pull requests opened t_copilot  -0.2   [-1.6, 1.3] 0.81000
+ Pull requests opened   chatgpt  -2.4 [-19.4, 18.1] 0.80000
+ Pull requests opened t_chatgpt  -1.1   [-2.5, 0.3] 0.13000
+     New repositories   copilot  13.7 [-14.1, 50.5] 0.37000
+     New repositories t_copilot  -2.2   [-5.3, 0.9] 0.16000
+     New repositories   chatgpt  -0.7 [-29.6, 40.1] 0.97000
+     New repositories t_chatgpt   0.1   [-2.9, 3.1] 0.97000
+
+Sensitivity, adding a COVID-era level shift (Mar 2020 - Jun 2021):
+              outcome      term  pct            ci   p_nw
+               Pushes     covid 16.1   [7.7, 25.3] 0.0001
+               Pushes   copilot  6.7  [-3.4, 18.0] 0.2000
+               Pushes t_copilot  0.5   [-0.7, 1.6] 0.4300
+               Pushes   chatgpt -6.1 [-20.3, 10.5] 0.4500
+               Pushes t_chatgpt -0.6   [-1.7, 0.6] 0.3300
+ Pull requests opened     covid 15.0   [3.8, 27.5] 0.0077
+ Pull requests opened   copilot -0.3 [-14.6, 16.4] 0.9700
+ Pull requests opened t_copilot  0.5   [-1.0, 2.1] 0.5100
+ Pull requests opened   chatgpt -2.4 [-19.2, 18.0] 0.8000
+ Pull requests opened t_chatgpt -1.1   [-2.5, 0.3] 0.1400
+     New repositories     covid  7.2  [-4.9, 20.9] 0.2500
+     New repositories   copilot 24.7  [-7.8, 68.5] 0.1500
+     New repositories t_copilot -1.9   [-5.1, 1.4] 0.2600
+     New repositories   chatgpt -0.7 [-29.7, 40.3] 0.9700
+     New repositories t_chatgpt  0.1   [-2.9, 3.1] 0.9600
+
+Excluded (under-recorded): 2021-10-15 
+
+Diagnostics:
+              outcome acf_lag1 ljung_box_p pre_trend_pct_per_year pre_r2
+               Pushes    0.402       0.001                 29.805  0.918
+ Pull requests opened    0.252       0.005                 29.475  0.943
+     New repositories    0.196       0.282                 35.255  0.927

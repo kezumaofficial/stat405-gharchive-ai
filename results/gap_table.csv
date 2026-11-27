@@ -1,0 +1,7 @@
+"outcome","period","gap","share_above_band","share_below_band"
+"Pushes","After Copilot",-0.152031459526194,0,0.375
+"Pushes","After ChatGPT",-0.305072924483653,0,0.84
+"Pull requests opened","After Copilot",-0.186532194866832,0,0.4375
+"Pull requests opened","After ChatGPT",-0.338667238959195,0,0.88
+"New repositories","After Copilot",-0.0304850712192767,0.125,0.3125
+"New repositories","After ChatGPT",-0.416550783522519,0,1
